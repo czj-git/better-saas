@@ -245,3 +245,51 @@ export const apiKey = pgTable('api_key', {
     .$defaultFn(() => /* @__PURE__ */ new Date())
     .notNull(),
 });
+
+export const aiModel = pgTable('ai_model', {
+  id: text('id').primaryKey(),
+  name: text('name').notNull(),
+  endpoint: text('endpoint').notNull(),
+  apiKey: text('api_key').notNull(),
+  provider: text('provider', { enum: ['openai', 'anthropic', 'custom'] })
+    .notNull()
+    .default('openai'),
+  userId: text('user_id')
+    .notNull()
+    .references(() => user.id, { onDelete: 'cascade' }),
+  createdAt: timestamp('created_at')
+    .$defaultFn(() => /* @__PURE__ */ new Date())
+    .notNull(),
+  updatedAt: timestamp('updated_at')
+    .$defaultFn(() => /* @__PURE__ */ new Date())
+    .notNull(),
+});
+
+export const chatConversation = pgTable('chat_conversation', {
+  id: text('id').primaryKey(),
+  title: text('title').notNull().default('New Chat'),
+  modelId: text('model_id')
+    .notNull()
+    .references(() => aiModel.id, { onDelete: 'cascade' }),
+  userId: text('user_id')
+    .notNull()
+    .references(() => user.id, { onDelete: 'cascade' }),
+  createdAt: timestamp('created_at')
+    .$defaultFn(() => /* @__PURE__ */ new Date())
+    .notNull(),
+  updatedAt: timestamp('updated_at')
+    .$defaultFn(() => /* @__PURE__ */ new Date())
+    .notNull(),
+});
+
+export const chatMessage = pgTable('chat_message', {
+  id: text('id').primaryKey(),
+  conversationId: text('conversation_id')
+    .notNull()
+    .references(() => chatConversation.id, { onDelete: 'cascade' }),
+  role: text('role', { enum: ['user', 'assistant'] }).notNull(),
+  content: text('content').notNull(),
+  createdAt: timestamp('created_at')
+    .$defaultFn(() => /* @__PURE__ */ new Date())
+    .notNull(),
+});

@@ -208,7 +208,8 @@
     "history": "History",
     "apiKeys": "API Keys",
     "blog": "Blog",
-    "blogCategories": "Categories"
+    "blogCategories": "Categories",
+    "aiModels": "AI Models"
   },
   "navbar": {
     "logo": {
@@ -217,6 +218,7 @@
     },
     "menu": {
       "blog": "Blog",
+      "chat": "Chat",
       "document": "Document",
       "pricing": "Pricing",
       "resources": "Resources",

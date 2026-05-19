@@ -61,3 +61,4 @@ CLAUDE.md
 
 /.open-next
 /.wrangler
+.env*.local

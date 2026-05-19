@@ -29,6 +29,10 @@ export const navbarConfig: NavbarConfig = {
         url: '/blog', // Will be prefixed with locale in hook
       },
       {
+        title: 'menu.chat', // i18n key
+        url: '/chat',
+      },
+      {
         title: 'menu.document', // i18n key
         url: '/docs',
       },

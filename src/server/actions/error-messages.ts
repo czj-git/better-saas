@@ -18,6 +18,7 @@ export async function getErrorMessage(key: string): Promise<string> {
       invalidFileType: '仅支持 JPEG、PNG、GIF、WebP 格式的图片',
       fileSizeTooLarge: '文件大小不能超过 10MB',
       fileAccessDenied: '无权访问此文件',
+      adminAccessRequired: '需要管理员权限',
     },
     en: {
       unauthorizedAccess: 'Unauthorized access',
@@ -32,6 +33,7 @@ export async function getErrorMessage(key: string): Promise<string> {
       invalidFileType: 'Only JPEG, PNG, GIF, WebP formats are supported',
       fileSizeTooLarge: 'File size cannot exceed 10MB',
       fileAccessDenied: 'Access denied to this file',
+      adminAccessRequired: 'Admin access required',
     },
   };
 

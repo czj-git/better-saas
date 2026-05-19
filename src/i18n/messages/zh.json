@@ -208,7 +208,8 @@
     "history": "历史",
     "apiKeys": "API密钥",
     "blog": "博客管理",
-    "blogCategories": "分类管理"
+    "blogCategories": "分类管理",
+    "aiModels": "AI 模型"
   },
   "navbar": {
     "logo": {
@@ -217,6 +218,7 @@
     },
     "menu": {
       "blog": "博客",
+      "chat": "AI 聊天",
       "document": "文档",
       "pricing": "定价",
       "resources": "资源",

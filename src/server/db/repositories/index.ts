@@ -19,3 +19,18 @@ export {
   FileRepository,
   fileRepository,
 } from './file-repository';
+export {
+  type AiModelRecord,
+  ModelRepository,
+  modelRepository,
+} from './model-repository';
+export {
+  type ChatConversationRecord,
+  ConversationRepository,
+  conversationRepository,
+} from './conversation-repository';
+export {
+  type ChatMessageRecord,
+  MessageRepository,
+  messageRepository,
+} from './message-repository';

@@ -1,6 +1,6 @@
 'use client';
 
-import { Coins, CreditCard, Files, FolderOpen, History, Key, PenTool, Shield, Users } from 'lucide-react';
+import { Brain, Coins, CreditCard, Files, FolderOpen, History, Key, PenTool, Shield, Users } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import type { ReactNode } from 'react';
 import { useMemo } from 'react';
@@ -91,6 +91,11 @@ export function ProtectedLayoutClient({ children }: ProtectedLayoutClientProps) 
           title: t('security'),
           href: '/settings/security',
           icon: Shield,
+        },
+        {
+          title: t('aiModels'),
+          href: '/settings/models',
+          icon: Brain,
         },
       ],
     });

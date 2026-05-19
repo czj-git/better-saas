@@ -167,7 +167,7 @@ export class PaymentRepository {
   async delete(id: string): Promise<boolean> {
     const result = await db.delete(payment).where(eq(payment.id, id));
 
-    return result.rowCount > 0;
+    return result.length > 0;
   }
 
   /**

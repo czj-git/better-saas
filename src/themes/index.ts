@@ -51,7 +51,12 @@ export type BlockName =
   | 'tech-stack'
   | 'theme-toggle'
   | 'user-avatar-menu'
-  | 'user-list';
+  | 'user-list'
+  | 'model-list'
+  | 'model-form'
+  | 'chat-sidebar'
+  | 'chat-messages'
+  | 'chat-input';
 
 export type LayoutName = 'landing' | 'protected' | 'protected-container' | 'protected-sidebar';
 
@@ -63,7 +68,9 @@ export type PageName =
   | 'file-manager'
   | 'home'
   | 'profile'
-  | 'security';
+  | 'security'
+  | 'models'
+  | 'chat';
 
 // ===========================================================================
 // Module Export Contracts
@@ -99,6 +106,8 @@ export interface ThemePageContracts {
   'api-key-manager': { SimpleApiKeyManager: ComponentType };
   'file-manager': { FileManager: ComponentType };
   security: { SecurityContent: ComponentType };
+  models: { ModelsPage: ComponentType };
+  chat: { ChatPage: ComponentType };
 }
 
 // biome-ignore lint/suspicious/noExplicitAny: dynamic module fallback
